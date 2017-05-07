@@ -4,5 +4,7 @@ The USB Blaster clones can be very cheap from ebay or suppliers such as [Hobby C
 
 Note: Altera software will not program non Altera chips as they deliberately block this.
 
+I am planning on using [OpenOCD](http://openocd.org/)
+
 [Web link](https://www.reddit.com/r/AskElectronics/comments/5b9rb4/atf750_programmer/)
 
