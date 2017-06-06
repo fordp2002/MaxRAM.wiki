@@ -1,0 +1,9 @@
+* Pin 1 CLK            IC76 Pin 2
+* Pin 2 CE             IC21 Pin 11
+* Pin 3 nROMSEL        IC76 Pin 9
+* Pin 4 Z1 (Free)      NC
+* Pin 5 Z2 (Free)      NC
+* Pin 6 Z3 (Free)      NC
+* Pin 7 Z4 (Free)      NC
+* Pin 8 NWDS           IC77 Pin 8
+
